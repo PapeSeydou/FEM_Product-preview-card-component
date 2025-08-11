@@ -5,6 +5,7 @@
 *.sketch
 *.fig
 product-preview-card-component-figma/
+.vscode/
 
 # Avoid accidental XD upload if you convert the design file
 ###############################################

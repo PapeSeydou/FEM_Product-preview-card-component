@@ -1,0 +1,127 @@
+$green-500: #3D8168;
+$green-600: #1A4032;
+$cream: #F2EAE2;
+$black: #1C232B;
+$grey: #6C7289;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,700,100,1&family=Montserrat:wght@100..900&display=swap');
+
+@import 'tokens';
+html{
+    font-size: 14px;
+}
+body{
+    background-color: $cream;
+    margin: 0;
+    padding:0 12px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    overflow: hidden;
+    max-width: 600px;
+    gap:0;
+    box-sizing: border-box;
+    @media (min-width: 530px) {
+        flex-direction: row;
+        
+    }
+}
+
+.card-header, .card-body{
+    flex: 1 1 50%;
+    box-sizing: border-box;
+}
+
+.card-body{
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 24px;
+    
+    .card-content{
+        display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 24px;
+    }
+}
+.card-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.btn{
+    align-self: stretch;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 0;
+    background-color: $green-500;
+    color: white;
+    font-family: $font-2-family;
+    font-weight: $font-2-weight;
+    font-size: $font-2-size;
+    line-height: $font-2-lh;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.product-pricing{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    .price{
+        font-family: $font-1-family;
+        font-weight: $font-1-weight;
+        font-size: $font-1-size;
+        line-height: $font-1-lh;
+        color: $green-500;
+    }
+    .old-price{
+        font-family: $font-5-family;
+        font-weight: $font-5-weight;
+        font-size: $font-5-size;
+        line-height: $font-5-lh;
+        color: $grey;
+    }
+
+}
+
+.product-tag{
+    text-transform: uppercase;
+    font-family: $font-4-family;
+    font-weight: $font-4-weight;
+    font-size: $font-4-size;
+    line-height: $font-4-lh;
+    letter-spacing: $font-4-ls;
+    color: $grey;
+}
+
+.product-title {
+    font-family: $font-1-family;
+    font-weight: $font-1-weight;
+    font-size: $font-1-size;
+    line-height: $font-1-lh;
+    color: $black;
+}
+
+.product-description{
+    font-family: $font-3-family;
+    font-weight: $font-3-weight;
+    font-size: $font-3-size;
+    line-height: $font-3-lh;
+    letter-spacing: $font-3-ls;
+    color: $grey;
+}
